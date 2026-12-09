@@ -2,16 +2,12 @@
 
   <img src="./assets/banner.png" alt="NorthBrains Analytics — AI-Powered Digital Solutions" width="100%" />
 
-  <br/><br/>
+  <h3>We build AI and turn it into apps people actually use.</h3>
 
-  **AI Solutions 🤖 &nbsp;·&nbsp; Mobile-First AI Applications 📱**
-
-  We design machine learning models and ship them as<br/>
-  beautiful, intuitive mobile experiences — straight from Poland 🇵🇱.
+  A small AI studio from Poland 🇵🇱 — machine learning models, shipped as mobile apps.
 
   <br/>
 
-  [![Website](https://img.shields.io/badge/Product-SportsAI--Pro-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.sportsai-pro.com)
   [![Email](https://img.shields.io/badge/Contact-contact@northbrains.eu-EA4335?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:contact@northbrains.eu)
   [![Location](https://img.shields.io/badge/Based%20in-Poland-DC143C?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
 
@@ -19,70 +15,40 @@
 
 ---
 
-## 👋 Who we are
+## 👋 What we do
 
-**NorthBrains Analytics** is an AI studio with a focused, two-part mission:
+- 🧠 **AI** — we design and train machine learning models that run in production, not in notebooks.
+- 📱 **Apps** — we build iOS and Android apps around those models, from UX to infrastructure.
 
-### 🧠 We build AI models
-We design, train and productionize **machine learning models** grounded in peer-reviewed research — predictive modeling, statistical learning, deep learning, and decision-support systems. Our models don't live in notebooks; they live in production, serving real users every day.
-
-### 📱 We ship them as mobile apps
-We then take those models and put them directly into users' pockets through **native mobile applications** for iOS and Android. The model isn't an afterthought or a "smart feature" — **the model is the product.** Everything around it — UX, data pipelines, infrastructure — exists to make that model feel effortless to use.
-
-> **Our philosophy:** *facts over opinions, data over hype, products over prototypes.*
+So far we've built **3 apps**:
 
 ---
 
-<div align="center">
-  <img src="./assets/sportsai-banner.png" alt="Sports AI-Pro" width="500" />
-</div>
+## 📲 Our apps
 
-## ⚽ Featured product — Sports AI-Pro
+### ⚽ Sports AI-Pro
+**AI-powered sports predictions.** Match probabilities with confidence scores, team stats and form, and a bet-slip builder — across football, basketball, hockey, tennis and more. Used by 10,000+ people.
 
-[**Sports AI-Pro**](https://www.sportsai-pro.com) is the showcase of how we work — a fully fledged mobile app built around our own machine learning models. It delivers **AI-powered sports predictions** with confidence percentages across the world's biggest leagues, trusted by **10,000+ users worldwide**.
+🌐 [**sportsai-pro.com**](https://www.sportsai-pro.com) &nbsp;·&nbsp; [App Store](https://apps.apple.com/app/id6504535122) &nbsp;·&nbsp; [Google Play](https://play.google.com/store/apps/details?id=com.northbrains.sportsaipro)
 
-### What's inside
+### 🌤️ Quietfront
+**A migraine diary with weather alerts you set.** Log an attack in one tap, see pressure and weather hour by hour, and get alerted when conditions match your own triggers. Export a PDF for your doctor.
 
-| | Feature | Description |
-|:---:|---|---|
-| 🎯 | **Predictions Panel** | Daily AI predictions with confidence scores, filterable by league. |
-| 📊 | **Analysis Panel** | Deep team stats, standings, form, and historical trends. |
-| 🛠️ | **Retrain AI Model** | Adjust your own weightings (attack, defense, etc.) and see how the model reacts in real time. |
-| 📝 | **BetSlip Builder** | Combine picks into a slip, see aggregate AI confidence, export and share. |
+🌐 [**quietfront.app**](https://quietfront.app) &nbsp;·&nbsp; *coming soon to iPhone & Android*
 
-### Coverage
+### 🌿 Airfront
+**Pollen count, allergy & asthma diary.** Daily pollen levels plant by plant for your location, a symptom diary matched against pollen, an asthma action plan and family profiles.
 
-> ⚽ &nbsp;Premier League · La Liga · Bundesliga · Serie A · Ligue 1 · Ekstraklasa · Champions League · Europa League · Conference League · UEFA<br/>
-> 🏀 &nbsp;NBA · EuroLeague &nbsp;&nbsp; 🏈 NFL &nbsp;&nbsp; 🏒 NHL &nbsp;&nbsp; ⚾ MLB &nbsp;&nbsp; 🎾 ATP · WTA<br/>
-> *…and many more, with new competitions added regularly.*
-
-### Get the app
-
-<p>
-  <a href="https://apps.apple.com/app/id6504535122">
-    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" height="48" />
-  </a>
-  &nbsp;
-  <a href="https://play.google.com/store/apps/details?id=com.northbrains.sportsaipro">
-    <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="48" />
-  </a>
-</p>
+🌐 [**airfront.app**](https://airfront.app) &nbsp;·&nbsp; *coming soon to iPhone & Android*
 
 ---
 
-## 📬 Let's talk
+## 📬 Get in touch
 
-Have a partnership idea, a research collaboration, or just want to chat about applied ML and mobile?
-
-<p>
-  <a href="https://www.sportsai-pro.com"><img src="https://img.shields.io/badge/Visit-sportsai--pro.com-2563EB?style=for-the-badge&logo=safari&logoColor=white" alt="Website" /></a>
-  <a href="mailto:contact@northbrains.eu"><img src="https://img.shields.io/badge/Email-contact@northbrains.eu-EA4335?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
-</p>
+Partnership idea, collaboration, or just want to talk about AI and apps? Write to us at **[contact@northbrains.eu](mailto:contact@northbrains.eu)**.
 
 <div align="center">
 
----
-
-<sub>© NorthBrains Analytics · Made with ☕, 📈 and a healthy dose of <code>scikit-learn</code> in Poland 🇵🇱</sub>
+<sub>© NorthBrains Analytics · Made in Poland 🇵🇱</sub>
 
 </div>
