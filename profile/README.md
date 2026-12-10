@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="./assets/banner.png" alt="NorthBrains Analytics — Navigate Data with Clarity" width="100%" />
+  <img src="./assets/northbrains-banner.png" alt="NorthBrains Analytics — Navigate Data with Clarity" width="100%" />
 
   <h3>We build AI and turn it into apps people actually use.</h3>
 
