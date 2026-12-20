@@ -14,8 +14,6 @@
 
 </div>
 
----
-
 ## The screen is just the surface
 
 | | |
@@ -26,8 +24,6 @@
 | ✅ **Tests and monitoring** | Every change is tested before it reaches users. |
 
 **From workshop to the stores in about eight weeks:** a workshop to set the scope and quote, screen design, two-week sprints with a demo on your phone after weeks 2, 4 and 6, then release in the App Store and Google Play. ASO and SEO after launch, if you want them.
-
----
 
 ## Our apps
 
@@ -45,14 +41,14 @@ A migraine diary that warns you about weather changes, based on thresholds you s
 Pollen, allergy and asthma diary. Pollen levels for each plant around you, the best time to head outside, a symptom diary, an asthma action plan and thunderstorm alerts.<br/>
 [airfront.app](https://airfront.app)
 
----
-
-## Have an idea? Let's talk.
-
-Write to us at **[contact@northbrains.eu](mailto:contact@northbrains.eu)** or get a quote at **[northbrains.eu](https://northbrains.eu)**.
+<br/>
 
 <div align="center">
-
-<sub>© NorthBrains Analytics · Made in Poland 🇵🇱</sub>
-
+  <h3>Have an idea? Let's talk.</h3>
+  <p>Tell us what you want to build. We start with a workshop where we set the scope and give you an exact quote.</p>
+  <a href="https://northbrains.eu"><img src="https://img.shields.io/badge/Get%20a%20quote%20%E2%86%92-f0371f?style=for-the-badge&logoColor=white" alt="Get a quote" /></a>
+  &nbsp;
+  <a href="mailto:contact@northbrains.eu"><img src="https://img.shields.io/badge/contact@northbrains.eu-131211?style=for-the-badge&logo=maildotru&logoColor=white" alt="contact@northbrains.eu" /></a>
+  <br/><br/>
+  <sub>© NorthBrains Analytics · Made in Poland 🇵🇱</sub>
 </div>
